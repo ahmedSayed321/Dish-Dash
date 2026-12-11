@@ -20,15 +20,11 @@ Dish Dash is an Android app for discovering recipes, exploring meal categories, 
 
 ## 📸 Screenshots
 
-Add your app screenshots to the `screenshots/` folder, then replace these filenames with the names of your images.
+<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at 10 34 44 PM" src="https://github.com/user-attachments/assets/b344fb0f-57b0-4137-a2b4-4863dc042e94" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at 10 34 43 PM" src="https://github.com/user-attachments/assets/f9a8d646-9d52-4f0e-b6f1-6a6ef96590c9" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at 10 34  PM" src="https://github.com/user-attachments/assets/a7a3ce4d-ad7d-4a30-8ec4-c99193fe4eba" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at  34 43 PM" src="https://github.com/user-attachments/assets/28d52124-2fde-4fcf-a7ee-c8d641067069" />
 
-| | | |
-|:---:|:---:|:---:|
-| <img src="screenshots/home.png" width="250" alt="Home screen"> | <img src="screenshots/search.png" width="250" alt="Search screen"> | <img src="screenshots/meal-details.png" width="250" alt="Meal details screen"> |
-| <img src="screenshots/favorites.png" width="250" alt="Favorites screen"> | <img src="screenshots/calendar.png" width="250" alt="Meal calendar screen"> | <img src="screenshots/profile.png" width="250" alt="Profile screen"> |
-| <img src="screenshots/sign-in.png" width="250" alt="Sign-in screen"> | <img src="screenshots/sign-up.png" width="250" alt="Sign-up screen"> | |
-
----
 
 ## 🏗️ Architecture
 
