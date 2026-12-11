@@ -20,11 +20,16 @@ Dish Dash is an Android app for discovering recipes, exploring meal categories, 
 
 ## 📸 Screenshots
 
-<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at 10 34 44 PM" src="https://github.com/user-attachments/assets/b344fb0f-57b0-4137-a2b4-4863dc042e94" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at 10 34 43 PM" src="https://github.com/user-attachments/assets/f9a8d646-9d52-4f0e-b6f1-6a6ef96590c9" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at 10 34  PM" src="https://github.com/user-attachments/assets/a7a3ce4d-ad7d-4a30-8ec4-c99193fe4eba" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-05-26 at  34 43 PM" src="https://github.com/user-attachments/assets/28d52124-2fde-4fcf-a7ee-c8d641067069" />
-
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/f9a8d646-9d52-4f0e-b6f1-6a6ef96590c9" width="230" alt="Home"><br><b>Home</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/28d52124-2fde-4fcf-a7ee-c8d641067069" width="230" alt="Browse recipes"><br><b>Browse recipes</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/b344fb0f-57b0-4137-a2b4-4863dc042e94" width="230" alt="Meal details"><br><b>Meal details</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/a7a3ce4d-ad7d-4a30-8ec4-c99193fe4eba" width="230" alt="Meal planner"><br><b>Meal planner</b></td>
+  </tr>
+</table>
 
 ## 🏗️ Architecture
 
